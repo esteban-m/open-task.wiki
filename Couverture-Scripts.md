@@ -1,14 +1,14 @@
 # Scripts (pipeline docs)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26273421492). Commit `4325aca56b627a971719049df860891234a1ef2d` — 2026-05-22
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26288041487). Commit `6ef65752805a2844354495483cf4b92cc8d6a3f9` — 2026-05-22
 
-![61.67%](https://img.shields.io/badge/coverage-61.67%25-brightgreen)
+![lines](https://img.shields.io/badge/lines-61.67%25-brightgreen)
 
 ## Synthèse (action Coverage Summary Markdown)
 
-|Total lines| Covered | Skipped | % |
-|--|--|--|--|
-| 1088 | 671 | 0 | 61.67 |
+| Métrique | Couvert / Total | Taux |
+| --- | --- | --- |
+| **Lignes** | 671 / 1088 | **61.67%** |
 
 ## Détail par fichier
 

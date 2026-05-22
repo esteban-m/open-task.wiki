@@ -1,14 +1,14 @@
 # Frontend (Nuxt / Vitest)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26273421492). Commit `4325aca56b627a971719049df860891234a1ef2d` — 2026-05-22
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26288041487). Commit `6ef65752805a2844354495483cf4b92cc8d6a3f9` — 2026-05-22
 
-![95.63%](https://img.shields.io/badge/coverage-95.63%25-brightgreen)
+![lines](https://img.shields.io/badge/lines-95.67%25-brightgreen)
 
 ## Synthèse (action Coverage Summary Markdown)
 
-|Total lines| Covered | Skipped | % |
-|--|--|--|--|
-| 2728 | 2609 | 0 | 95.63 |
+| Métrique | Couvert / Total | Taux |
+| --- | --- | --- |
+| **Lignes** | 2635 / 2754 | **95.67%** |
 
 ## Détail par fichier
 
@@ -30,19 +30,19 @@
 | `frontend/composables/useToast.ts` | 43/46 | 93.47% |
 | `frontend/stores/lists.ts` | 42/44 | 95.45% |
 | `frontend/app.vue` | 12/12 | 100% |
-| `frontend/components/calendar/CalendarView.vue` | 284/284 | 100% |
+| `frontend/components/calendar/CalendarView.vue` | 285/285 | 100% |
 | `frontend/components/common/MarkdownContent.vue` | 54/54 | 100% |
-| `frontend/components/kanban/KanbanView.vue` | 184/184 | 100% |
+| `frontend/components/kanban/KanbanView.vue` | 187/187 | 100% |
 | `frontend/components/layout/ConfirmModal.vue` | 27/27 | 100% |
 | `frontend/components/layout/LeftSidebar.vue` | 125/125 | 100% |
-| `frontend/components/layout/MainContent.vue` | 176/176 | 100% |
+| `frontend/components/layout/MainContent.vue` | 177/177 | 100% |
 | `frontend/components/layout/RightSidebar.vue` | 216/216 | 100% |
-| `frontend/components/layout/SidebarPanel.vue` | 180/180 | 100% |
+| `frontend/components/layout/SidebarPanel.vue` | 191/191 | 100% |
 | `frontend/components/lists/ListEditModal.vue` | 81/81 | 100% |
-| `frontend/components/lists/ListShareModal.vue` | 144/144 | 100% |
+| `frontend/components/lists/ListShareModal.vue` | 148/148 | 100% |
 | `frontend/components/tasks/TaskCard.vue` | 57/57 | 100% |
-| `frontend/components/tasks/TaskForm.vue` | 108/108 | 100% |
-| `frontend/components/ui/ThemePicker.vue` | 83/83 | 100% |
+| `frontend/components/tasks/TaskForm.vue` | 112/112 | 100% |
+| `frontend/components/ui/ThemePicker.vue` | 85/85 | 100% |
 | `frontend/components/ui/ToastContainer.vue` | 49/49 | 100% |
 | `frontend/composables/useAccessToken.ts` | 14/14 | 100% |
 | `frontend/composables/useAuth.ts` | 15/15 | 100% |
