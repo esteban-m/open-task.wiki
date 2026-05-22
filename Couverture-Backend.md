@@ -1,6 +1,6 @@
 # Backend (NestJS)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26304496252). Commit `97ab2721d0f3b973d7148ea8263fa874fa0b2b71` — 2026-05-22
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26306863735). Commit `c33d81b0008973d5bd288ec6e5508b92cc96a504` — 2026-05-22
 
 ![lines](https://img.shields.io/badge/lines-93%25-brightgreen)
 
