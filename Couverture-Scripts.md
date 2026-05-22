@@ -1,6 +1,6 @@
 # Scripts (pipeline docs)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26293872502). Commit `cead8230f6fc8c1f7b2fcf3199d084f3dc19e8d0` — 2026-05-22
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26294959695). Commit `d6e715195162b6756b015e1be0daa617d0758909` — 2026-05-22
 
 ![lines](https://img.shields.io/badge/lines-61.67%25-brightgreen)
 
