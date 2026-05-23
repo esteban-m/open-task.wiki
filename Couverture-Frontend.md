@@ -1,6 +1,6 @@
 # Frontend (Nuxt / Vitest)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26319459980). Commit `052a18d6be18fb50ba37326f911f76dd6a74f606` — 2026-05-23
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26320093228). Commit `da7b7dbddde56f6751c9de94ce52f3d4c9e69646` — 2026-05-23
 
 ![lines](https://img.shields.io/badge/lines-95.67%25-brightgreen)
 
