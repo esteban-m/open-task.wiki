@@ -1,34 +1,29 @@
 # Frontend (Nuxt / Vitest)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26330798617). Commit `3300bc298624439b9b5b441cca02ab3d4d59bf4c` — 2026-05-23
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26331281044). Commit `081a4ccc9f8aeb5d49751b1ca8feb77665edb111` — 2026-05-23
 
-![lines](https://img.shields.io/badge/lines-95.86%25-brightgreen)
+![lines](https://img.shields.io/badge/lines-98.51%25-brightgreen)
 
 ## Synthèse (action Coverage Summary Markdown)
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 2640 / 2754 | **95.86%** |
+| **Lignes** | 2713 / 2754 | **98.51%** |
 
 ## Détail par fichier
 
 | Fichier | Lignes | Couverture |
 | --- | --- | --- |
-| `frontend/pages/index.vue` | 0/0 | 0% |
-| `frontend/pages/login.vue` | 0/0 | 0% |
-| `frontend/pages/register.vue` | 0/0 | 0% |
-| `frontend/plugins/realtime.client.ts` | 7/12 | 58.33% |
-| `frontend/composables/useMarkdown.ts` | 27/42 | 64.28% |
-| `frontend/composables/useSocket.ts` | 80/108 | 74.07% |
-| `frontend/composables/useApi.ts` | 70/90 | 77.77% |
-| `frontend/stores/tasks.ts` | 86/102 | 84.31% |
-| `frontend/composables/useRealtimeSync.ts` | 74/86 | 86.04% |
+| `frontend/composables/useSocket.ts` | 92/108 | 85.18% |
 | `frontend/middleware/auth.ts` | 14/16 | 87.5% |
 | `frontend/composables/useCalendarTasks.ts` | 61/69 | 88.4% |
 | `frontend/composables/useListTasks.ts` | 22/24 | 91.66% |
 | `frontend/composables/useToast.ts` | 43/46 | 93.47% |
 | `frontend/components/ui/AppLogo.vue` | 17/18 | 94.44% |
 | `frontend/stores/lists.ts` | 42/44 | 95.45% |
+| `frontend/stores/tasks.ts` | 98/102 | 96.07% |
+| `frontend/composables/useRealtimeSync.ts` | 84/86 | 97.67% |
+| `frontend/composables/useApi.ts` | 89/90 | 98.88% |
 | `frontend/app.vue` | 12/12 | 100% |
 | `frontend/components/calendar/CalendarView.vue` | 285/285 | 100% |
 | `frontend/components/common/MarkdownContent.vue` | 54/54 | 100% |
@@ -50,11 +45,13 @@
 | `frontend/composables/useLeftDrawer.ts` | 10/10 | 100% |
 | `frontend/composables/useListColor.ts` | 14/14 | 100% |
 | `frontend/composables/useListPermission.ts` | 28/28 | 100% |
+| `frontend/composables/useMarkdown.ts` | 42/42 | 100% |
 | `frontend/composables/useSessionInit.ts` | 38/38 | 100% |
 | `frontend/composables/useTaskEnrichment.ts` | 15/15 | 100% |
 | `frontend/composables/useTheme.ts` | 33/33 | 100% |
 | `frontend/config/themes.ts` | 25/25 | 100% |
 | `frontend/plugins/auth-init.client.ts` | 8/8 | 100% |
+| `frontend/plugins/realtime.client.ts` | 12/12 | 100% |
 | `frontend/plugins/theme.client.ts` | 4/4 | 100% |
 | `frontend/stores/auth.ts` | 24/24 | 100% |
 | `frontend/utils/apiError.ts` | 32/32 | 100% |
