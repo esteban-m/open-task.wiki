@@ -1,14 +1,14 @@
 # Backend (NestJS)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26320093228). Commit `da7b7dbddde56f6751c9de94ce52f3d4c9e69646` — 2026-05-23
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26320726608). Commit `393f21bf88788b5ebecd1683727fe591c0ad7b84` — 2026-05-23
 
-![lines](https://img.shields.io/badge/lines-93%25-brightgreen)
+![lines](https://img.shields.io/badge/lines-93.08%25-brightgreen)
 
 ## Synthèse (action Coverage Summary Markdown)
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 2405 / 2586 | **93%** |
+| **Lignes** | 2407 / 2586 | **93.08%** |
 
 ## Détail par fichier
 
@@ -18,7 +18,6 @@
 | `backend/src/common/config/validate-production-secrets.ts` | 33/66 | 50% |
 | `backend/src/common/filters/http-exception.filter.ts` | 36/72 | 50% |
 | `backend/src/common/filters/all-exceptions.filter.ts` | 91/100 | 91% |
-| `backend/src/common/guards/jwt-auth.guard.ts` | 30/32 | 93.75% |
 | `backend/src/lists/lists.service.ts` | 428/452 | 94.69% |
 | `backend/src/auth/auth.service.ts` | 300/316 | 94.94% |
 | `backend/src/auth/jwt.strategy.ts` | 60/62 | 96.77% |
@@ -29,6 +28,7 @@
 | `backend/src/auth/auth.controller.ts` | 160/160 | 100% |
 | `backend/src/auth/refresh-token-hash.ts` | 12/12 | 100% |
 | `backend/src/common/decorators/current-user.decorator.ts` | 18/18 | 100% |
+| `backend/src/common/guards/jwt-auth.guard.ts` | 32/32 | 100% |
 | `backend/src/prisma/prisma.service.ts` | 26/26 | 100% |
 | `backend/src/tasks/tasks.controller.ts` | 188/188 | 100% |
 | `backend/src/tasks/tasks.gateway.ts` | 298/298 | 100% |

@@ -1,14 +1,14 @@
 # Frontend (Nuxt / Vitest)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26320093228). Commit `da7b7dbddde56f6751c9de94ce52f3d4c9e69646` — 2026-05-23
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26320726608). Commit `393f21bf88788b5ebecd1683727fe591c0ad7b84` — 2026-05-23
 
-![lines](https://img.shields.io/badge/lines-95.67%25-brightgreen)
+![lines](https://img.shields.io/badge/lines-95.86%25-brightgreen)
 
 ## Synthèse (action Coverage Summary Markdown)
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 2635 / 2754 | **95.67%** |
+| **Lignes** | 2640 / 2754 | **95.86%** |
 
 ## Détail par fichier
 
@@ -19,15 +19,15 @@
 | `frontend/pages/register.vue` | 0/0 | 0% |
 | `frontend/plugins/realtime.client.ts` | 7/12 | 58.33% |
 | `frontend/composables/useMarkdown.ts` | 27/42 | 64.28% |
-| `frontend/composables/useSocket.ts` | 76/108 | 70.37% |
+| `frontend/composables/useSocket.ts` | 80/108 | 74.07% |
 | `frontend/composables/useApi.ts` | 70/90 | 77.77% |
 | `frontend/stores/tasks.ts` | 86/102 | 84.31% |
 | `frontend/composables/useRealtimeSync.ts` | 74/86 | 86.04% |
 | `frontend/middleware/auth.ts` | 14/16 | 87.5% |
 | `frontend/composables/useCalendarTasks.ts` | 61/69 | 88.4% |
-| `frontend/components/ui/AppLogo.vue` | 16/18 | 88.88% |
 | `frontend/composables/useListTasks.ts` | 22/24 | 91.66% |
 | `frontend/composables/useToast.ts` | 43/46 | 93.47% |
+| `frontend/components/ui/AppLogo.vue` | 17/18 | 94.44% |
 | `frontend/stores/lists.ts` | 42/44 | 95.45% |
 | `frontend/app.vue` | 12/12 | 100% |
 | `frontend/components/calendar/CalendarView.vue` | 285/285 | 100% |
