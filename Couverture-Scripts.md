@@ -1,6 +1,6 @@
 # Scripts (docs + CI)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26341393715). Commit `3508934f9ce1871fb0563a9da687c833f2e62261` — 2026-05-23
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26342400036). Commit `3c34560c7b7001680186cd8aa5875d1d7ddd66b8` — 2026-05-23
 
 ![lines](https://img.shields.io/badge/lines-100%25-brightgreen)
 
@@ -8,7 +8,7 @@
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 1959 / 1959 | **100%** |
+| **Lignes** | 1998 / 1998 | **100%** |
 
 ## Détail par fichier
 
@@ -17,7 +17,7 @@
 | `scripts/docs/cli.mjs` | 48/48 | 100% |
 | `scripts/docs/src/build-pages-site.mjs` | 99/99 | 100% |
 | `scripts/docs/src/pipeline.mjs` | 44/44 | 100% |
-| `scripts/docs/src/commands/validate-mistral.mjs` | 8/8 | 100% |
+| `scripts/docs/src/commands/validate-mistral.mjs` | 10/10 | 100% |
 | `scripts/docs/src/core/config.mjs` | 17/17 | 100% |
 | `scripts/docs/src/core/paths.mjs` | 21/21 | 100% |
 | `scripts/docs/src/generators/api-reference.mjs` | 67/67 | 100% |
@@ -29,7 +29,7 @@
 | `scripts/docs/src/services/github.mjs` | 104/104 | 100% |
 | `scripts/docs/src/services/links.mjs` | 178/178 | 100% |
 | `scripts/docs/src/services/mermaid.mjs` | 24/24 | 100% |
-| `scripts/docs/src/services/mistral.mjs` | 130/130 | 100% |
+| `scripts/docs/src/services/mistral.mjs` | 167/167 | 100% |
 | `scripts/docs/src/services/navigation.mjs` | 82/82 | 100% |
 | `scripts/docs/src/services/prisma-erd.mjs` | 92/92 | 100% |
 | `scripts/docs/src/services/sanitize.mjs` | 78/78 | 100% |
