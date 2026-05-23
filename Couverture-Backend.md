@@ -1,19 +1,20 @@
 # Backend (NestJS)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26335236722). Commit `d7282b63d055b015b73cb6115b7e875ddae51300` — 2026-05-23
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26337800754). Commit `0f040bc0eb58bf13564c7fb1e70b667107c9ecca` — 2026-05-23
 
-![lines](https://img.shields.io/badge/lines-93.54%25-brightgreen)
+![lines](https://img.shields.io/badge/lines-93.11%25-brightgreen)
 
 ## Synthèse (action Coverage Summary Markdown)
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 2419 / 2586 | **93.54%** |
+| **Lignes** | 2432 / 2612 | **93.11%** |
 
 ## Détail par fichier
 
 | Fichier | Lignes | Couverture |
 | --- | --- | --- |
+| `backend/src/common/openapi-document.ts` | 13/26 | 50% |
 | `backend/src/common/config/validate-production-secrets.ts` | 33/66 | 50% |
 | `backend/src/common/filters/http-exception.filter.ts` | 36/72 | 50% |
 | `backend/src/common/pipes/color-validation.pipe.ts` | 45/90 | 50% |
