@@ -1,27 +1,27 @@
 # Backend (NestJS)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26331281044). Commit `081a4ccc9f8aeb5d49751b1ca8feb77665edb111` — 2026-05-23
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26335236722). Commit `d7282b63d055b015b73cb6115b7e875ddae51300` — 2026-05-23
 
-![lines](https://img.shields.io/badge/lines-93.08%25-brightgreen)
+![lines](https://img.shields.io/badge/lines-93.54%25-brightgreen)
 
 ## Synthèse (action Coverage Summary Markdown)
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 2407 / 2586 | **93.08%** |
+| **Lignes** | 2419 / 2586 | **93.54%** |
 
 ## Détail par fichier
 
 | Fichier | Lignes | Couverture |
 | --- | --- | --- |
-| `backend/src/common/pipes/color-validation.pipe.ts` | 41/90 | 45.56% |
 | `backend/src/common/config/validate-production-secrets.ts` | 33/66 | 50% |
 | `backend/src/common/filters/http-exception.filter.ts` | 36/72 | 50% |
-| `backend/src/common/filters/all-exceptions.filter.ts` | 91/100 | 91% |
+| `backend/src/common/pipes/color-validation.pipe.ts` | 45/90 | 50% |
+| `backend/src/common/filters/all-exceptions.filter.ts` | 93/100 | 93% |
 | `backend/src/lists/lists.service.ts` | 428/452 | 94.69% |
-| `backend/src/auth/auth.service.ts` | 300/316 | 94.94% |
 | `backend/src/auth/jwt.strategy.ts` | 60/62 | 96.77% |
 | `backend/src/lists/lists.controller.ts` | 244/252 | 96.83% |
+| `backend/src/auth/auth.service.ts` | 306/316 | 96.84% |
 | `backend/src/common/list-access/list-access.service.ts` | 150/152 | 98.68% |
 | `backend/src/health.controller.ts` | 18/18 | 100% |
 | `backend/src/auth/auth-cookie.ts` | 78/78 | 100% |

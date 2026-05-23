@@ -1,6 +1,6 @@
 # Scripts (docs + CI)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26331281044). Commit `081a4ccc9f8aeb5d49751b1ca8feb77665edb111` — 2026-05-23
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26335236722). Commit `d7282b63d055b015b73cb6115b7e875ddae51300` — 2026-05-23
 
 ![lines](https://img.shields.io/badge/lines-100%25-brightgreen)
 
@@ -8,7 +8,7 @@
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 1826 / 1826 | **100%** |
+| **Lignes** | 1856 / 1856 | **100%** |
 
 ## Détail par fichier
 
@@ -34,13 +34,14 @@
 | `scripts/docs/src/services/sanitize.mjs` | 78/78 | 100% |
 | `scripts/docs/src/services/sources.mjs` | 29/29 | 100% |
 | `scripts/docs/src/services/writer.mjs` | 8/8 | 100% |
-| `scripts/ci/cli.mjs` | 53/53 | 100% |
+| `scripts/ci/cli.mjs` | 57/57 | 100% |
 | `scripts/ci/src/core/e2e-config.mjs` | 1/1 | 100% |
 | `scripts/ci/src/core/load-e2e.mjs` | 115/115 | 100% |
 | `scripts/ci/src/core/paths.mjs` | 17/17 | 100% |
 | `scripts/ci/src/playwright/demo-slugs.mjs` | 27/27 | 100% |
 | `scripts/ci/src/playwright/videos-to-gifs.mjs` | 160/160 | 100% |
 | `scripts/ci/src/reports/assert-e2e.mjs` | 29/29 | 100% |
+| `scripts/ci/src/reports/fix-lcov-paths.mjs` | 26/26 | 100% |
 | `scripts/ci/src/reports/merge-summaries.mjs` | 62/62 | 100% |
 | `scripts/ci/src/reports/summary-markdown.mjs` | 56/56 | 100% |
 | `scripts/ci/src/reports/wiki-pages.mjs` | 114/114 | 100% |
