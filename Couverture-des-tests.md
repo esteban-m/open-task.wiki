@@ -1,21 +1,21 @@
 # Couverture des tests
 
-> Généré automatiquement par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26327397824).  
-> Commit : `8c7f128604c731070cafb3e340d25d4076cc2479` — 2026-05-23
+> Généré automatiquement par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26330798617).  
+> Commit : `3300bc298624439b9b5b441cca02ab3d4d59bf4c` — 2026-05-23
 
-![lines](https://img.shields.io/badge/lines-90.61%25-brightgreen)
+![lines](https://img.shields.io/badge/lines-94.11%25-brightgreen)
 
 ## Vue d’ensemble (monorepo)
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 6493 / 7166 | **90.61%** |
+| **Lignes** | 6744 / 7166 | **94.11%** |
 
 ## Rapports par paquet
 
 - [Backend (NestJS)](Couverture-Backend)
 - [Frontend (Nuxt / Vitest)](Couverture-Frontend)
-- [Scripts (pipeline docs)](Couverture-Scripts)
+- [Scripts (docs + CI)](Couverture-Scripts)
 
 ---
 
