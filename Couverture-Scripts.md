@@ -1,6 +1,6 @@
 # Scripts (docs + CI)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26342857278). Commit `10963b233f5d56efdecde3c3d3c649e38a96537c` — 2026-05-23
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26343378918). Commit `462129ac6399e6b32b89e4383a2b5dfe3ad5043a` — 2026-05-23
 
 ![lines](https://img.shields.io/badge/lines-100%25-brightgreen)
 
@@ -8,14 +8,14 @@
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 1998 / 1998 | **100%** |
+| **Lignes** | 2046 / 2046 | **100%** |
 
 ## Détail par fichier
 
 | Fichier | Lignes | Couverture |
 | --- | --- | --- |
 | `scripts/docs/cli.mjs` | 48/48 | 100% |
-| `scripts/docs/src/build-pages-site.mjs` | 99/99 | 100% |
+| `scripts/docs/src/build-pages-site.mjs` | 147/147 | 100% |
 | `scripts/docs/src/pipeline.mjs` | 44/44 | 100% |
 | `scripts/docs/src/commands/validate-mistral.mjs` | 10/10 | 100% |
 | `scripts/docs/src/core/config.mjs` | 17/17 | 100% |
