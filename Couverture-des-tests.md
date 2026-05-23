@@ -1,15 +1,15 @@
 # Couverture des tests
 
-> Généré automatiquement par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26339230182).  
-> Commit : `c24694afeb7742458c9b59e54e27e8222aa78d51` — 2026-05-23
+> Généré automatiquement par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26339970832).  
+> Commit : `8cf2b5c9dbd3e680e31d8b7ae5b7d19f41026931` — 2026-05-23
 
-![lines](https://img.shields.io/badge/lines-97.57%25-brightgreen)
+![lines](https://img.shields.io/badge/lines-97.29%25-brightgreen)
 
 ## Vue d’ensemble (monorepo)
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 7308 / 7490 | **97.57%** |
+| **Lignes** | 7353 / 7558 | **97.29%** |
 
 ## Rapports par paquet
 

@@ -1,20 +1,21 @@
 # Backend (NestJS)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26339230182). Commit `c24694afeb7742458c9b59e54e27e8222aa78d51` — 2026-05-23
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26339970832). Commit `8cf2b5c9dbd3e680e31d8b7ae5b7d19f41026931` — 2026-05-23
 
-![lines](https://img.shields.io/badge/lines-93.16%25-brightgreen)
+![lines](https://img.shields.io/badge/lines-92.43%25-brightgreen)
 
 ## Synthèse (action Coverage Summary Markdown)
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 2478 / 2660 | **93.16%** |
+| **Lignes** | 2503 / 2708 | **92.43%** |
 
 ## Détail par fichier
 
 | Fichier | Lignes | Couverture |
 | --- | --- | --- |
-| `backend/src/common/openapi-document.ts` | 15/30 | 50% |
+| `backend/src/common/openapi-document.ts` | 17/34 | 50% |
+| `backend/src/common/openapi-helpers.ts` | 21/42 | 50% |
 | `backend/src/common/config/validate-production-secrets.ts` | 33/66 | 50% |
 | `backend/src/common/filters/http-exception.filter.ts` | 36/72 | 50% |
 | `backend/src/common/pipes/color-validation.pipe.ts` | 45/90 | 50% |
@@ -31,7 +32,7 @@
 | `backend/src/common/decorators/current-user.decorator.ts` | 18/18 | 100% |
 | `backend/src/common/guards/jwt-auth.guard.ts` | 32/32 | 100% |
 | `backend/src/prisma/prisma.service.ts` | 26/26 | 100% |
-| `backend/src/tasks/tasks.controller.ts` | 202/202 | 100% |
+| `backend/src/tasks/tasks.controller.ts` | 204/204 | 100% |
 | `backend/src/tasks/tasks.gateway.ts` | 298/298 | 100% |
 | `backend/src/tasks/tasks.service.ts` | 194/194 | 100% |
 
