@@ -1,7 +1,7 @@
 # Couverture des tests
 
-> Généré automatiquement par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26347471513).  
-> Commit : `fac4f9e45d8f4bd8a51131329fa523c8177bb47e` — 2026-05-24
+> Généré automatiquement par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26347890452).  
+> Commit : `31120ba25e98e3839c16e1ead4c4a7e27bd4f7a5` — 2026-05-24
 
 ![lines](https://img.shields.io/badge/lines-97.32%25-brightgreen)
 
