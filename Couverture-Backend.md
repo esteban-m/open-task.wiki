@@ -1,14 +1,14 @@
 # Backend (NestJS)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26367376546). Commit `5b6741fcabb47ba6e4cda7cab0c964affcace261` — 2026-05-24
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26396274593). Commit `01ad40bcc4aec31b3f2a3181c3c2220efe18d597` — 2026-05-25
 
-![lines](https://img.shields.io/badge/lines-92.43%25-brightgreen)
+![lines](https://img.shields.io/badge/lines-92.45%25-brightgreen)
 
 ## Synthèse (action Coverage Summary Markdown)
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 2503 / 2708 | **92.43%** |
+| **Lignes** | 2509 / 2714 | **92.45%** |
 
 ## Détail par fichier
 
@@ -33,7 +33,7 @@
 | `backend/src/common/guards/jwt-auth.guard.ts` | 32/32 | 100% |
 | `backend/src/prisma/prisma.service.ts` | 26/26 | 100% |
 | `backend/src/tasks/tasks.controller.ts` | 204/204 | 100% |
-| `backend/src/tasks/tasks.gateway.ts` | 298/298 | 100% |
+| `backend/src/tasks/tasks.gateway.ts` | 304/304 | 100% |
 | `backend/src/tasks/tasks.service.ts` | 194/194 | 100% |
 
 

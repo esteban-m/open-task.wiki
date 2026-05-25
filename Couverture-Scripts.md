@@ -1,6 +1,6 @@
 # Scripts (docs + CI)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26367376546). Commit `5b6741fcabb47ba6e4cda7cab0c964affcace261` — 2026-05-24
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26396274593). Commit `01ad40bcc4aec31b3f2a3181c3c2220efe18d597` — 2026-05-25
 
 ![lines](https://img.shields.io/badge/lines-100%25-brightgreen)
 

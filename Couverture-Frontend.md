@@ -1,6 +1,6 @@
 # Frontend (Nuxt / Vitest)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26367376546). Commit `5b6741fcabb47ba6e4cda7cab0c964affcace261` — 2026-05-24
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26396274593). Commit `01ad40bcc4aec31b3f2a3181c3c2220efe18d597` — 2026-05-25
 
 ![lines](https://img.shields.io/badge/lines-100%25-brightgreen)
 
@@ -8,7 +8,7 @@
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 2891 / 2891 | **100%** |
+| **Lignes** | 2932 / 2932 | **100%** |
 
 ## Détail par fichier
 
@@ -31,26 +31,26 @@
 | `frontend/components/ui/ThemePicker.vue` | 85/85 | 100% |
 | `frontend/components/ui/ToastContainer.vue` | 49/49 | 100% |
 | `frontend/composables/useAccessToken.ts` | 14/14 | 100% |
-| `frontend/composables/useApi.ts` | 90/90 | 100% |
+| `frontend/composables/useApi.ts` | 106/106 | 100% |
 | `frontend/composables/useAuth.ts` | 15/15 | 100% |
 | `frontend/composables/useCalendarTasks.ts` | 69/69 | 100% |
 | `frontend/composables/useDueDate.ts` | 31/31 | 100% |
-| `frontend/composables/useHomePage.ts` | 47/47 | 100% |
+| `frontend/composables/useHomePage.ts` | 48/48 | 100% |
 | `frontend/composables/useLeftDrawer.ts` | 10/10 | 100% |
 | `frontend/composables/useListColor.ts` | 14/14 | 100% |
 | `frontend/composables/useListPermission.ts` | 28/28 | 100% |
 | `frontend/composables/useListTasks.ts` | 24/24 | 100% |
 | `frontend/composables/useLoginPage.ts` | 28/28 | 100% |
 | `frontend/composables/useMarkdown.ts` | 42/42 | 100% |
-| `frontend/composables/useRealtimeSync.ts` | 86/86 | 100% |
+| `frontend/composables/useRealtimeSync.ts` | 87/87 | 100% |
 | `frontend/composables/useRegisterPage.ts` | 52/52 | 100% |
-| `frontend/composables/useSessionInit.ts` | 38/38 | 100% |
-| `frontend/composables/useSocket.ts` | 111/111 | 100% |
+| `frontend/composables/useSessionInit.ts` | 39/39 | 100% |
+| `frontend/composables/useSocket.ts` | 115/115 | 100% |
 | `frontend/composables/useTaskEnrichment.ts` | 15/15 | 100% |
-| `frontend/composables/useTheme.ts` | 33/33 | 100% |
+| `frontend/composables/useTheme.ts` | 34/34 | 100% |
 | `frontend/composables/useToast.ts` | 46/46 | 100% |
 | `frontend/config/themes.ts` | 25/25 | 100% |
-| `frontend/middleware/auth.ts` | 12/12 | 100% |
+| `frontend/middleware/auth.ts` | 23/23 | 100% |
 | `frontend/plugins/auth-init.client.ts` | 8/8 | 100% |
 | `frontend/plugins/realtime.client.ts` | 12/12 | 100% |
 | `frontend/plugins/theme.client.ts` | 4/4 | 100% |
@@ -59,5 +59,6 @@
 | `frontend/stores/tasks.ts` | 102/102 | 100% |
 | `frontend/utils/apiError.ts` | 32/32 | 100% |
 | `frontend/utils/auth-route-guard.ts` | 11/11 | 100% |
+| `frontend/utils/runtime-flags.ts` | 6/6 | 100% |
 
 
