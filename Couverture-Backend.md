@@ -1,39 +1,39 @@
 # Backend (NestJS)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26396274593). Commit `01ad40bcc4aec31b3f2a3181c3c2220efe18d597` — 2026-05-25
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26408434296). Commit `61df44459d3cdc8182a0952c24da796b11bdb3a5` — 2026-05-25
 
-![lines](https://img.shields.io/badge/lines-92.45%25-brightgreen)
+![lines](https://img.shields.io/badge/lines-100%25-brightgreen)
 
 ## Synthèse (action Coverage Summary Markdown)
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 2509 / 2714 | **92.45%** |
+| **Lignes** | 1357 / 1357 | **100%** |
 
 ## Détail par fichier
 
 | Fichier | Lignes | Couverture |
 | --- | --- | --- |
-| `backend/src/common/openapi-document.ts` | 17/34 | 50% |
-| `backend/src/common/openapi-helpers.ts` | 21/42 | 50% |
-| `backend/src/common/config/validate-production-secrets.ts` | 33/66 | 50% |
-| `backend/src/common/filters/http-exception.filter.ts` | 36/72 | 50% |
-| `backend/src/common/pipes/color-validation.pipe.ts` | 45/90 | 50% |
-| `backend/src/common/filters/all-exceptions.filter.ts` | 93/100 | 93% |
-| `backend/src/lists/lists.service.ts` | 428/452 | 94.69% |
-| `backend/src/auth/jwt.strategy.ts` | 60/62 | 96.77% |
-| `backend/src/auth/auth.service.ts` | 306/316 | 96.84% |
-| `backend/src/lists/lists.controller.ts` | 270/278 | 97.12% |
-| `backend/src/common/list-access/list-access.service.ts` | 150/152 | 98.68% |
-| `backend/src/health.controller.ts` | 18/18 | 100% |
-| `backend/src/auth/auth-cookie.ts` | 78/78 | 100% |
-| `backend/src/auth/auth.controller.ts` | 164/164 | 100% |
-| `backend/src/auth/refresh-token-hash.ts` | 12/12 | 100% |
-| `backend/src/common/decorators/current-user.decorator.ts` | 18/18 | 100% |
-| `backend/src/common/guards/jwt-auth.guard.ts` | 32/32 | 100% |
-| `backend/src/prisma/prisma.service.ts` | 26/26 | 100% |
-| `backend/src/tasks/tasks.controller.ts` | 204/204 | 100% |
-| `backend/src/tasks/tasks.gateway.ts` | 304/304 | 100% |
-| `backend/src/tasks/tasks.service.ts` | 194/194 | 100% |
+| `backend/src/health.controller.ts` | 9/9 | 100% |
+| `backend/src/auth/auth-cookie.ts` | 39/39 | 100% |
+| `backend/src/auth/auth.controller.ts` | 82/82 | 100% |
+| `backend/src/auth/auth.service.ts` | 158/158 | 100% |
+| `backend/src/auth/jwt.strategy.ts` | 31/31 | 100% |
+| `backend/src/auth/refresh-token-hash.ts` | 6/6 | 100% |
+| `backend/src/common/openapi-document.ts` | 17/17 | 100% |
+| `backend/src/common/openapi-helpers.ts` | 21/21 | 100% |
+| `backend/src/common/config/validate-production-secrets.ts` | 33/33 | 100% |
+| `backend/src/common/decorators/current-user.decorator.ts` | 9/9 | 100% |
+| `backend/src/common/filters/all-exceptions.filter.ts` | 50/50 | 100% |
+| `backend/src/common/filters/http-exception.filter.ts` | 36/36 | 100% |
+| `backend/src/common/guards/jwt-auth.guard.ts` | 16/16 | 100% |
+| `backend/src/common/list-access/list-access.service.ts` | 76/76 | 100% |
+| `backend/src/common/pipes/color-validation.pipe.ts` | 45/45 | 100% |
+| `backend/src/lists/lists.controller.ts` | 139/139 | 100% |
+| `backend/src/lists/lists.service.ts` | 226/226 | 100% |
+| `backend/src/prisma/prisma.service.ts` | 13/13 | 100% |
+| `backend/src/tasks/tasks.controller.ts` | 102/102 | 100% |
+| `backend/src/tasks/tasks.gateway.ts` | 152/152 | 100% |
+| `backend/src/tasks/tasks.service.ts` | 97/97 | 100% |
 
 

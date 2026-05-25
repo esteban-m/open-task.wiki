@@ -1,6 +1,6 @@
 # Frontend (Nuxt / Vitest)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26396274593). Commit `01ad40bcc4aec31b3f2a3181c3c2220efe18d597` — 2026-05-25
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26408434296). Commit `61df44459d3cdc8182a0952c24da796b11bdb3a5` — 2026-05-25
 
 ![lines](https://img.shields.io/badge/lines-100%25-brightgreen)
 
@@ -8,7 +8,7 @@
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 2932 / 2932 | **100%** |
+| **Lignes** | 2960 / 2960 | **100%** |
 
 ## Détail par fichier
 
@@ -30,9 +30,9 @@
 | `frontend/components/ui/AppLogo.vue` | 18/18 | 100% |
 | `frontend/components/ui/ThemePicker.vue` | 85/85 | 100% |
 | `frontend/components/ui/ToastContainer.vue` | 49/49 | 100% |
-| `frontend/composables/useAccessToken.ts` | 14/14 | 100% |
+| `frontend/composables/useAccessToken.ts` | 17/17 | 100% |
 | `frontend/composables/useApi.ts` | 106/106 | 100% |
-| `frontend/composables/useAuth.ts` | 15/15 | 100% |
+| `frontend/composables/useAuth.ts` | 28/28 | 100% |
 | `frontend/composables/useCalendarTasks.ts` | 69/69 | 100% |
 | `frontend/composables/useDueDate.ts` | 31/31 | 100% |
 | `frontend/composables/useHomePage.ts` | 48/48 | 100% |
@@ -44,8 +44,8 @@
 | `frontend/composables/useMarkdown.ts` | 42/42 | 100% |
 | `frontend/composables/useRealtimeSync.ts` | 87/87 | 100% |
 | `frontend/composables/useRegisterPage.ts` | 52/52 | 100% |
-| `frontend/composables/useSessionInit.ts` | 39/39 | 100% |
-| `frontend/composables/useSocket.ts` | 115/115 | 100% |
+| `frontend/composables/useSessionInit.ts` | 40/40 | 100% |
+| `frontend/composables/useSocket.ts` | 114/114 | 100% |
 | `frontend/composables/useTaskEnrichment.ts` | 15/15 | 100% |
 | `frontend/composables/useTheme.ts` | 34/34 | 100% |
 | `frontend/composables/useToast.ts` | 46/46 | 100% |
@@ -59,6 +59,7 @@
 | `frontend/stores/tasks.ts` | 102/102 | 100% |
 | `frontend/utils/apiError.ts` | 32/32 | 100% |
 | `frontend/utils/auth-route-guard.ts` | 11/11 | 100% |
+| `frontend/utils/pinia-app.ts` | 12/12 | 100% |
 | `frontend/utils/runtime-flags.ts` | 6/6 | 100% |
 
 

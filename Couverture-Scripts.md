@@ -1,6 +1,6 @@
 # Scripts (docs + CI)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26396274593). Commit `01ad40bcc4aec31b3f2a3181c3c2220efe18d597` — 2026-05-25
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26408434296). Commit `61df44459d3cdc8182a0952c24da796b11bdb3a5` — 2026-05-25
 
 ![lines](https://img.shields.io/badge/lines-100%25-brightgreen)
 
@@ -8,7 +8,7 @@
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 2046 / 2046 | **100%** |
+| **Lignes** | 2182 / 2182 | **100%** |
 
 ## Détail par fichier
 
@@ -27,7 +27,7 @@
 | `scripts/docs/src/generators/database.mjs` | 28/28 | 100% |
 | `scripts/docs/src/services/diagrams.mjs` | 36/36 | 100% |
 | `scripts/docs/src/services/github.mjs` | 104/104 | 100% |
-| `scripts/docs/src/services/links.mjs` | 178/178 | 100% |
+| `scripts/docs/src/services/links.mjs` | 184/184 | 100% |
 | `scripts/docs/src/services/mermaid.mjs` | 24/24 | 100% |
 | `scripts/docs/src/services/mistral.mjs` | 167/167 | 100% |
 | `scripts/docs/src/services/navigation.mjs` | 82/82 | 100% |
@@ -35,7 +35,7 @@
 | `scripts/docs/src/services/sanitize.mjs` | 78/78 | 100% |
 | `scripts/docs/src/services/sources.mjs` | 29/29 | 100% |
 | `scripts/docs/src/services/writer.mjs` | 8/8 | 100% |
-| `scripts/ci/cli.mjs` | 57/57 | 100% |
+| `scripts/ci/cli.mjs` | 61/61 | 100% |
 | `scripts/ci/src/core/e2e-config.mjs` | 1/1 | 100% |
 | `scripts/ci/src/core/load-e2e.mjs` | 115/115 | 100% |
 | `scripts/ci/src/core/paths.mjs` | 17/17 | 100% |
@@ -43,7 +43,8 @@
 | `scripts/ci/src/playwright/videos-to-gifs.mjs` | 160/160 | 100% |
 | `scripts/ci/src/reports/assert-e2e.mjs` | 29/29 | 100% |
 | `scripts/ci/src/reports/fix-lcov-paths.mjs` | 26/26 | 100% |
-| `scripts/ci/src/reports/merge-summaries.mjs` | 62/62 | 100% |
+| `scripts/ci/src/reports/merge-lcov.mjs` | 118/118 | 100% |
+| `scripts/ci/src/reports/merge-summaries.mjs` | 70/70 | 100% |
 | `scripts/ci/src/reports/summary-markdown.mjs` | 56/56 | 100% |
 | `scripts/ci/src/reports/wiki-pages.mjs` | 114/114 | 100% |
 
