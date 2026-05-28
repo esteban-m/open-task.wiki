@@ -1,6 +1,6 @@
 # Frontend (Nuxt / Vitest)
 
-> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26427809557). Commit `f2056aa06110e8997ea765a8cb2de0f42cdd1b32` — 2026-05-26
+> Généré par [CI Wiki — couverture](https://github.com/esteban-m/open-task/actions/runs/26579128668). Commit `4cacc7ba2fb98d366a9efe94dde56571c2094a81` — 2026-05-28
 
 ![lines](https://img.shields.io/badge/lines-100%25-brightgreen)
 
@@ -8,13 +8,13 @@
 
 | Métrique | Couvert / Total | Taux |
 | --- | --- | --- |
-| **Lignes** | 2970 / 2970 | **100%** |
+| **Lignes** | 2973 / 2973 | **100%** |
 
 ## Détail par fichier
 
 | Fichier | Lignes | Couverture |
 | --- | --- | --- |
-| `frontend/app.vue` | 12/12 | 100% |
+| `frontend/app.vue` | 15/15 | 100% |
 | `frontend/components/calendar/CalendarView.vue` | 285/285 | 100% |
 | `frontend/components/common/MarkdownContent.vue` | 54/54 | 100% |
 | `frontend/components/kanban/KanbanView.vue` | 187/187 | 100% |
